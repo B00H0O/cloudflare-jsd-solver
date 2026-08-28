@@ -2,7 +2,7 @@
 
 By @B00H0. Updates on Telegram: @HK407.
 
-Solves Cloudflare's silent JSD challenge natively in Go (no browser, no JS engine). Fetches the
+Solves Cloudflare's silent JSD challenge natively in Go (no browser, no sandbox). Fetches the
 page, scrapes `__CF$cv$params`, deobfuscates the JSD script, builds the fingerprint payload,
 LZ-compresses it, and POSTs the oneshot to mint `cf_clearance`. One ~zero-dependency binary,
 hands you back the cookie jar + UA for replay.
