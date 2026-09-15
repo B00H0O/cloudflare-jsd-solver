@@ -30,6 +30,12 @@ go build -o jsd_solver.exe .
 ./jsd_solver.exe
 ```
 
+Or run with Docker Compose:
+
+```bash
+docker compose up -d
+```
+
 API is on `http://localhost:8191` by default.
 
 ## API
