@@ -1,3 +1,4 @@
+//go:build windows
 // Cloudflare JSD Solver | Made by @B00H0 | t.me/HK407
 package main
 

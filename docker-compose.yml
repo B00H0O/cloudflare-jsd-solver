@@ -1,0 +1,15 @@
+services:
+  cloudflare-jsd-solver:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cloudflare-jsd-solver:latest
+    container_name: cloudflare-jsd-solver
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PORT:-8191}:8191"
+    environment:
+      - LISTEN_HOST=0.0.0.0
+      - PORT=8191
+      - MAX_CONCURRENT=${MAX_CONCURRENT:-50}
+      - TIMEOUT_SEC=${TIMEOUT_SEC:-30}
